@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İyi Ki Doğdun Yiğit</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Arka plan ışıkları -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main>
+
+        <!-- BAŞLIK -->
+        <section class="hero">
+
+            <p class="small-title">BUGÜN SENİN GÜNÜN</p>
+
+            <h1>
+                İyi ki doğdun,
+                <span>Yiğit.</span>
+            </h1>
+
+            <p class="subtitle">
+                24 yılın anısına, sana bırakılmış küçük notlar...
+            </p>
+
+        </section>
+
+
+        <!-- PASTA -->
+        <section class="cake-section">
+
+            <div id="candles" class="candles"></div>
+
+            <div class="cake">
+
+                <div class="cake-top"></div>
+
+                <div class="cake-cream"></div>
+
+                <div class="cake-body">
+
+                    <div class="cake-line"></div>
+                    <div class="cake-line second"></div>
+
+                </div>
+
+                <div class="cake-bottom"></div>
+
+            </div>
+
+            <p id="candle-count" class="candle-count">
+                Henüz mum yakılmadı.
+            </p>
+
+        </section>
+
+
+        <!-- FOTOĞRAF -->
+        <section class="photo-section">
+
+            <div class="photo-frame">
+
+                <img
+                    src="yigit.jpeg"
+                    alt="Yiğit"
+                >
+
+            </div>
+
+            <p class="photo-caption">
+                24 yılın sadece bir karesi.
+            </p>
+
+        </section>
+
+
+        <!-- NOT YAZ BUTONU -->
+        <section class="write-section">
+
+            <button id="open-letter-button" class="write-button">
+
+                <span>Yiğit'e Not Yaz</span>
+
+                <span class="plus">+</span>
+
+            </button>
+
+            <p>
+                Ona söylemek istediğin birkaç şey varsa,
+                burada bırakabilirsin.
+            </p>
+
+        </section>
+
+
+        <!-- MEKTUPLAR -->
+        <section class="letters-section">
+
+            <div class="section-title">
+
+                <span></span>
+
+                <h2>Ona Bırakılan Notlar</h2>
+
+                <span></span>
+
+            </div>
+
+            <div id="letters" class="letters">
+
+                <div class="loading">
+                    Mektuplar yükleniyor...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MEKTUP YAZMA MODALI -->
+    <div id="letter-modal" class="modal">
+
+        <div class="letter-paper">
+
+            <button id="close-modal" class="close-button">
+                ×
+            </button>
+
+            <div class="paper-decoration">
+                ✦
+            </div>
+
+            <h2>Yiğit'e bir not bırak</h2>
+
+            <p class="paper-subtitle">
+                İçinden geldiği gibi yaz.
+            </p>
+
+            <form id="letter-form">
+
+                <label for="name">
+                    İsmin
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    maxlength="40"
+                    placeholder="Adını yaz..."
+                    required
+                >
+
+
+                <label for="message">
+                    Mesajın
+                </label>
+
+                <textarea
+                    id="message"
+                    maxlength="1000"
+                    placeholder="Yiğit'e söylemek istediğin şeyler..."
+                    required
+                ></textarea>
+
+
+                <button
+                    type="submit"
+                    class="send-button"
+                    id="send-button"
+                >
+                    Mektubu Bırak
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- OKUMA MODALI -->
+    <div id="read-modal" class="modal">
+
+        <div class="read-letter">
+
+            <button id="close-read-modal" class="close-button">
+                ×
+            </button>
+
+            <p class="to-text">
+                Yiğit'e,
+            </p>
+
+            <h2 id="read-name"></h2>
+
+            <div class="letter-divider"></div>
+
+            <p id="read-message"></p>
+
+            <div class="letter-signature">
+                ✦
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FIREBASE -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
